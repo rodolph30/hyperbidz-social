@@ -510,7 +510,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified
 - **Photo rights:** Used Al Bayan's own ring photo (a young bay with handler, not captioned with the horse's name), credited "الصورة: البيان · من المزاد".
 
-### 37. SAR 1.3 million falcon, bought by Nova Falcon
+### 37. SAR 1.3 million falcon, bought by Nova Falcon (posted as M039)
 - **EN headline:** Canadian-bred falcon fetches SAR 1.3m, the top bird of Riyadh's 2026 auction
 - **AR headline:** صقر بـ1.3 مليون ريال يتصدر مزاد ملهم 2026
 - **Item:** Juvenile **three-quarter Gyr Super White** (described as a "Mathlouth gyr"), bred by Jim Wilson Falcons, Ontario, Canada.
@@ -521,6 +521,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Sources:** [SPA (official)](https://www.spa.gov.sa/en/N2654281); [Gulf News](https://gulfnews.com/world/gulf/saudi/most-expensive-falcon-of-2026-sells-for-346000-in-saudi-arabia-1.500643894); also [SPA closing report](https://www.spa.gov.sa/en/N2662064)
 - **Confidence:** Verified
 - **Photo rights:** SPA photo, plus video posted by the National Center for Falcons (@NCFSaudi). Ask SPA or the Center.
+- **Re-check 30 Nov 2026:** SPA night report (16 Aug): SAR 1.3M, opened SAR 200K, "mottled gyr (Super White) chick", night total SAR 1.45M from one Canadian farm; SPA closing (26 Aug): "Mathlouth Gyr", most expensive this year, second in auction history, SAR 33M from 2,200+ falcons, 5–25 Aug; Gulf News: Jim Wilson Falcons, Nova Falcon buyer. Photo: SPA image M10611458 from the night report (white gyr on glove), SPA logo cropped.
 
 ### 38. Safeya Binzagr's "Coffee Shop in Madina Road": $2.1 million (posted as M033)
 - **EN headline:** Saudi painter's "Coffee Shop" sells for $2.1m, 10 times its estimate
