@@ -258,6 +258,7 @@ Compiled 23 October 2026. 17 entries: **16 Verified** and **1 Partly verified**.
 - **Confidence:** Verified. Canvas's USD figure ($190,361) does not match the exchange rate, so use GBP, or HENI's $222,100.
 - **Photo:** The Christie's lot page og:image and HENI's og:image are both the painting ("Image courtesy of Christie's"). Canvas's og:image is a Samia Halaby work, so it is not this item.
 - **Caution:** Present it as a landscape of a north-Lebanon valley, with no religious framing.
+- **Used:** M040 (1 Dec 2026). Re-checked on the Christie's press release (est. £50–70K, 2–16 June), lot page (88.9 x 58.6 cm, 1980s), Canvas (£165,100, more than double the high estimate, led the sale, closed 16 June) and HENI (star lot). Photo: Christie's image via HENI's og:image (christies.com host returned nothing).
 
 ### 16. Huguette Caland, *Vive la liberté*: £330,200
 - **EN headline:** Caland's 2.5-metre "Vive la liberté" fetches £330,200

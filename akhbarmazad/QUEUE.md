@@ -65,7 +65,7 @@ The daily run takes the first story with `status: todo`, **unless** a fresh veri
 | 57 | R41 | Saudi-bred Hur falcon hits SAR 500,000 | $133K | Malham, Riyadh | 2023 | Verified | todo |
 | 58 | R43 | Rare Salali goat sells for AED 70,000 | $19.1K | Ras Al Khaimah | 2025 | Partly verified | todo |
 | 59 | R44 | Plate 411 sells for QR 3.55m in Doha | $975K | Doha | 2016 | Verified | todo |
-| 60 | L15 | Douaihy's Wadi Qannoubine landscape sells for more than twice its estimate | ≈ $222,100 (£165,100) | London / online (Christie's) | 2026 | Verified | todo |
+| 60 | L15 | Douaihy's Wadi Qannoubine landscape sells for more than twice its estimate | ≈ $222,100 (£165,100) | London / online (Christie's) | 2026 | Verified | made: M040 (1 Dec 2026; Lebanon's turn (last Lebanese M036); no fresh insane result 24 Nov–1 Dec: NCF falcon auction closed without beating SAR 375K, Bonhams/Christie's nothing new for Lebanon, Sotheby's Abu Dhabi fine-art sale is 10 Dec (Guiragossian est. $120–180K: watch), RTA 84th online auction still open; L10/L2/L5 no photo, L9 Diriyah again after M030/M033, L12 same £444,500/Sotheby's/record card as M028, L13 blast-related; re-verified on Christie's press release + lot page, Canvas, HENI; USD left off (sources disagree); Christie's image via HENI) |
 | 61 | R46 | Qatari owner buys stallion for AED 850,000 in Ajman | $231K | Ajman | 2024 | Verified | todo |
 | 62 | R32 | The SAR 1.75m falcon: Riyadh's all-time auction record | $466.7K | Malham, Riyadh | 2021 | Verified | todo |
 | 63 | L16 | Caland's "Vive la liberté" fetches £330,200 | ≈ $433,300 | London (Christie's) | 2025 | Verified | todo |
