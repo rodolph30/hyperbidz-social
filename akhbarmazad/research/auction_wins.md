@@ -340,7 +340,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Partly verified (one outlet, based partly on social-media images)
 - **Photo rights:** Gulf News credits "Social media". No official photo. Do not reuse.
 
-### 23. Dubai plate "BB 88": AED 14 million
+### 23. Dubai plate "BB 88": AED 14 million (posted as M041)
 - **EN headline:** BB 88: AED 14m for a "double-eight" Dubai plate
 - **AR headline:** لوحة «BB 88» تُباع بـ14 مليون درهم في مزاد طرق دبي
 - **Item:** Dubai plate **BB 88**.
@@ -351,6 +351,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Sources:** [RTA press release (official)](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/aed98-million-in-revenues-from-the-119th-open-auction-for-number-plates); [Khaleej Times](https://www.khaleejtimes.com/uae/transport/dubai-plate-bb-88-sold-dh14-million-rta-auction)
 - **Confidence:** Verified
 - **Photo rights:** The RTA release includes an official image. Ask RTA.
+- **Re-checked 2 Dec 2026:** RTA release, Khaleej Times, Gulf News, Gulf Today all give AED 14M, highest bid of the 119th open auction (Grand Hyatt Dubai, Sat 27 Sep 2025; 90 plates, AED 97.95M). Photo used for M041: RTA image via Gulf News (SOLD screen).
 
 ### 24. Etisalat 050-7777777: AED 7,877,777
 - **EN headline:** 050-7777777 sells for AED 7,877,777; even the price was lucky sevens
