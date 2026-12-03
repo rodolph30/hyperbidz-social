@@ -549,17 +549,17 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified
 - **Photo rights:** Sotheby's and Getty. Ask Sotheby's. Used Sotheby's own lot image (M030, 21 Nov 2026). Lot estimate $800,000–1,200,000 (Sotheby's lot page), so it sold at the top of its estimate.
 
-### 40. S'hail falcon: QR 911,000
-- **EN headline:** Mongolian falcon sells for QR 911,000 at Katara's S'hail
-- **AR headline:** صقر منغولي بـ911 ألف ريال في مزاد «سهيل» بكتارا
-- **Item:** A falcon described as a "Mongolian bird".
-- **Winner:** **Bader Mohsen Misfer Saeed al-Subaey** (named by Gulf Times).
-- **Price:** QAR 911,000 (≈ US$250K).
-- **Where/when:** Daily falcon auction at S'hail 2022 (Katara International Hunting and Falcons Exhibition), Katara Cultural Village, Doha. Penultimate day, 9 September 2022.
-- **Wow detail:** It was the top bid of the show. The next-highest bids were QR 202,200 and QR 171,000.
-- **Sources:** [Gulf Times](https://www.gulf-times.com/story/724001/S-hail-2022-a-resounding-success); [The Peninsula (citing QNA)](https://thepeninsulaqatar.com/article/10/09/2022/shail-witnesses-highest-price-bid-at-daily-falcon-auction)
-- **Confidence:** Verified
-- **Photo rights:** Not checked. Ask Katara / S'hail organisers.
+### 40. S'hail falcon: QR 966,000 (corrected 3 Dec 2026; was QR 911,000)
+- **EN headline:** Falcon sells for QR 966,000, the top price of S'hail 2022
+- **AR headline:** صقر بـ966 ألف ريال قطري في مزاد «سهيل» بكتارا
+- **Item:** A falcon (species not given for the top lot). The QR 911,000 bird of the evening before was "a Mongolian bird" (Gulf Times).
+- **Winner:** **Muteb Muneer Al Qahtani** (named by QNA and Al Sharq). The QR 911,000 bird went to Bader Mohsen Misfer Saeed al-Subaey.
+- **Price:** QAR 966,000 (≈ US$265K).
+- **Where/when:** Daily falcon auction at S'hail 2022 (Katara International Hunting and Falcons Exhibition), Katara Cultural Village, Doha. Closing day, Saturday 10 September 2022. QR 911,000 on Friday 9 September.
+- **Wow detail:** The top price of the whole show; the next-highest earlier bids were QR 202,200 and QR 171,000. 56 falcons in the auction (Al Sharq).
+- **Sources:** [QNA (official, AR)](https://qna.org.qa/ar-QA/news/news-details?id=0077-%D8%A7%D8%AE%D8%AA%D8%AA%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9-%D9%85%D9%86-%D9%85%D8%B9%D8%B1%D8%B6-%D9%83%D8%AA%D8%A7%D8%B1%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D8%B5%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D8%B5%D9%82%D9%88%D8%B1-%D8%B3%D9%87%D9%8A%D9%84-2022&date=10%2F09%2F2022); [QNA (EN)](https://www.qna.org.qa/en/News-Area/News/2022-09/11/0038-s'hail-2022-concludes); [Al Sharq](https://al-sharq.com/article/11/09/2022/%D8%B5%D9%82%D8%B1-%D8%A8%D9%82%D8%B1%D8%A7%D8%A8%D8%A9-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B1%D9%8A%D8%A7%D9%84-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D9%82%D9%88%D8%B1-%D9%81%D9%8A-%D9%85%D8%B2%D8%A7%D8%AF-%D8%B3%D9%87%D9%8A%D9%84-2022-2). Gulf Times ([link](https://www.gulf-times.com/story/724001/S-hail-2022-a-resounding-success)) and The Peninsula report QR 911,000 as the top: written before the closing-day sale.
+- **Confidence:** Verified (official QNA + Al Sharq)
+- **Photo rights:** QNA closing-report photo of the auction floor (used for M042, credited "الصورة: قنا").
 
 ### 41. Saudi-bred Hur falcon: SAR 500,000
 - **EN headline:** Saudi-bred Hur falcon hits SAR 500,000, a Middle East record for a locally bred bird
