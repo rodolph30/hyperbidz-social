@@ -55,7 +55,7 @@ The daily run takes the first story with `status: todo`, **unless** a fresh veri
 | 47 | R28 | D5 for AED 33m | $8.99M | Dubai | 2016 | Verified | todo |
 | 48 | L12 | Huguette Caland world record: £444,500 | $540,668 | London (Sotheby's) | 2023 | Verified | todo |
 | 49 | R29 | AA 8 sells for AED 35m for 1 Billion Meals | $9.53M | Dubai | 2022 | Verified | todo |
-| 50 | R30 | Abu Dhabi plate "2" fetches AED 23.3m | $6.34M | Abu Dhabi | 2022 | Verified | todo |
+| 50 | R30 | Abu Dhabi plate "2" fetches AED 23.3m | $6.34M | Abu Dhabi | 2022 | Verified | made: M043 (4 Dec 2026; no fresh insane result 27 Nov–4 Dec: NCF falcon auction closed (≈SAR 7M total, top still SAR 375K), RTA 84th online auction no results published, Absher rounds without reported big prices, Christie's London silver bowl £12.1M not regional, Riyadh "Al Onwan" real-estate auction SAR 110M (property, dull), Kuwait R45 re-checked (Al Jarida confirms, but no photo), nothing Lebanese; Lebanon not due (M040 was); plate OK after M042 falcon, Abu Dhabi instead of Dubai after M041; R28 Dubai plate held back; earlier todos as before (no photo / one source / partly verified / Lebanese); re-verified on Khaleej Times, The National, Gulf News (opening bid Dh2.5m, Paddle 2, buyer not named); The National's own photo (Victor Besa) of plate 2 on the hall screen) |
 | 51 | R33 | 054-9999999 sells for AED 5 million | $1.36M | Dubai | 2022 | Verified | todo |
 | 52 | L13 | "We Are All Beirut": £560,750 raised for Beirut's arts scene and the Lebanese Red Cross | ≈ $746,000 (our conversion) | London / online (Christie's) | 2020 | Verified | todo |
 | 53 | R35 | BB 12 tops Dubai's biggest-ever plate night: AED 109m | $2.63M | Dubai | 2025 | Verified | todo |

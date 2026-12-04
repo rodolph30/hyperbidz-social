@@ -437,7 +437,8 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Wow detail:** Plate 11 (code 2) set the tone at AED 5M. The Abu Dhabi auction raised about AED 111M in total, per The National.
 - **Sources:** [Khaleej Times](https://www.khaleejtimes.com/uae/abu-dhabi-car-plate-number-2-sells-for-over-dh23-million); [The National](https://www.thenationalnews.com/uae/2023/04/08/dubai-special-vehicle-plate-7-sold-for-dh55-million/) (mentions the AED 23.3M sale and AED 111M total)
 - **Confidence:** Verified
-- **Photo rights:** Not checked. Ask Emirates Auction or Abu Dhabi Mobility (ITC).
+- **Re-checked 4 Dec 2026 (posted as M043):** Gulf News adds that bidding began at Dh2.5M and the plate went to "the owner of Paddle 2" (buyer not named); the night's own total was Dh40.27M per Gulf News (The National's Dh101M/111M figures are cumulative), so no total is used. Photo: The National's own (Victor Besa) of plate 2 on the hall screen.
+- **Photo rights:** The National's own photos (Victor Besa / The National).
 
 ### 31. Qatar plate 55555: QR 13.7 million
 - **EN headline:** Qatari pays QR 13.7m for plate 55555
@@ -618,8 +619,8 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Where/when:** Public auction by Viva at a Kuwait hotel. October 2010 (Gulf News, 21 October 2010, citing Al Aan).
 - **Wow detail:** Bidding opened at KD 100,000. The previous Kuwait record was KD 116,500 for Zain's 90000000.
 - **Sources:** [Gulf News (citing Al Aan)](https://gulfnews.com/business/mobile-number-sold-for-dh27-million-in-kuwait-1.699753)
-- **Confidence:** Partly verified (one outlet relaying a Kuwaiti portal)
-- **Photo rights:** None found.
+- **Confidence:** Partly verified (one outlet relaying a Kuwaiti portal). 4 Dec 2026: Al Jarida (Kuwaiti daily) also reports the sale ("«VIVA» باعت رقمها 55555555 بأغلى سعر لأول مرة في الكويت", https://www.aljarida.com/articles/1461887910467650600), so two outlets now; still no photo.
+- **Photo rights:** None found (Al Jarida's article has no image).
 
 ### 46. Stallion Admiraal: AED 850,000 to a Qatari owner
 - **EN headline:** Qatari owner buys champion stallion for AED 850,000 in Ajman
