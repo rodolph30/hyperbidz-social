@@ -272,6 +272,7 @@ Compiled 23 October 2026. 17 entries: **16 Verified** and **1 Partly verified**.
 - **Confidence:** Verified
 - **Photo:** The Christie's lot page and story page og:images are both the painting (© Christie's Images Ltd).
 - **Caution:** The title translates as "Long Live Freedom". Keep the Arabic headline to the size and the price, as above, to avoid a political reading.
+- **Used:** M044 (5 Dec 2026). Re-checked on the Christie's press release (£330,200, second after *Poem*) and lot page data (lot 4, est. GBP 180,000–250,000, price realised 330200, 125.7 x 247.6 cm). Title left out of card and caption. Photo: Christie's story-page image (2640x1650), cropped to the painting; the lot-image host timed out.
 
 ### 17. "Mouawad Mondera": CHF 7.16 million
 - **EN headline:** A Lebanese jeweller buys a 60.19-carat flawless diamond for CHF 7.16m
