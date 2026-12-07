@@ -64,6 +64,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 | 46 | Qatari owner buys stallion for AED 850,000 in Ajman | Stallion Admiraal | $231K | Ajman | 2024 | Verified |
 | 47 | Bahrain plate 630000 fetches BD 79,000 | Bahrain plate 630000 | $210K | Manama | 2018 | Verified |
 | 48 | Two digits, AED 6.72m: CC 44 tops Dubai's 121st plate auction | Dubai plate CC 44 | $1.83M | Dubai | 2026 | Verified |
+| 50 | AJ Yas tops the 2026 Ajman horse auction at AED 2m | Purebred Arabian horse AJ Yas | $544K | Ajman | 2026 | Verified |
 
 ---
 
@@ -671,6 +672,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified (official + outlets)
 - **Photo rights:** SPA press photo, credited.
 
+### 50. AJ Yas: AED 2 million at the 2026 Ajman horse auction (posted as M046)
+- **EN headline:** AJ Yas tops the Ajman Arabian Horse Auction at AED 2 million
+- **AR headline:** «ع ج ياس» يتصدر مزاد مربط عجمان بمليوني درهم
+- **Item:** Purebred Arabian horse **AJ Yas** (ع ج ياس), by **Shanghai AA** out of **Al Amaria / Al Amrya**; "distinguished results in several championships" (no championship named by the sources).
+- **Winner:** Not disclosed by any source.
+- **Price:** AED 2,000,000 (≈ US$544,588 at 3.6725; the card says نحو 544 ألف دولار).
+- **Where/when:** Ajman Arabian Horse Auction, Ajman Stud (مربط عجمان), Al Bahia, Ajman. Organised by the Emirates Arabian Horse Society. Saturday **21 November 2026**.
+- **Wow detail:** 59 of the 61 horses offered sold, for AED 10,788,000 in all; 91 registered bidders (38 from the UAE, 53 from abroad) and 39 buyers (25 UAE, 14 abroad), with remote bidding through the society's app.
+- **Sources:** [WAM, official](https://www.wam.ae/en/article/c3du0lz-ajman-arabian-horse-auction-records-over-aed10) ([Arabic](https://www.wam.ae/ar/article/c3dtsig)); [Gulf News](https://gulfnews.com/uae/ajman/ajman-arabian-horse-auction-records-over-dh10-million-in-sales-1.500757199); [Al Bayan](https://www.albayan.ae/sports/equestrian/1566918)
+- **Confidence:** Verified (official WAM report, carried by Gulf News and Al Bayan)
+- **Photo rights:** The WAM auction photo used by both Gulf News and Al Bayan (a horse shown in the Ajman ring at night). It is not captioned as AJ Yas, so credit it "الصورة: وام · من المزاد".
+
 ---
 
 ## Recurring events to watch (late 2026 → early 2027)
@@ -709,7 +722,10 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Saudi plate "1V", SAR 10M, reportedly bought by Yazeed Al Rajhi (Jan 2024).** Sourced to "social media reports" only. Unverified, and a named individual is involved.
 - **Kuwait sheep "sold for KD 73,000".** Instagram reel only. Unverified.
 - **Saudi rams "sold for SR 1M" (2013–2014).** Old relays by Emirates 24|7 of local papers. Too weak.
-- **Female camel, AED 10M, Abu Dhabi (2010).** Found only as a Reuters relay on Ynet. Old, single source; re-verify before use.
+- **Female camel, AED 10M, Abu Dhabi (2010).** Re-checked 7 Dec 2026 and still not usable: the sources contradict each other on the buyer. Arabian Business, citing WAM, says Dubai's Crown Prince Sheikh Hamdan bin Mohammed bought a female camel for AED 10M at the Mazayin Dhafra festival; Reuters (via Ynet) and Emarat Al Youm say breeder Hamdan bin Ghanem Al Falahi bought three camels for AED 24M, one of them at AED 10M; The National (12 Feb 2010) says the organisers could not confirm who the AED 10M buyer was, and no source says whether it was an auction or a private deal at the festival.
+- **Acrobatic "Gallabi" pigeon, KD 23,000 (~$76K), Kuwait (2018).** Gulf News only, based on a viral auction video; no buyer, no organiser, no usable photo.
+- **Saudi sheep, SAR 1 million (Hafr, 2018).** Gulf News relaying the Kuwaiti daily Al Rai, buyer and seller unnamed, no photo.
+- **ADIHEX 2025 camel calf, AED 500,000 (entry 42).** Re-checked 7 Dec 2026: ADNEC's own release, WAM, Emirates 24|7, The Brew and News of Bahrain all give only the AED 1.77M session total, so the AED 500K and the buyer's name still rest on Khaleej Times alone.
 - **Qatar plate Q 444444 (Dec 2025).** No final price found (bidding stood at QR 9.66M). **Q 800000 at QR 6.302M** came from a single local relay (Marhaba citing Al Sharq).
 - **Qatar "QR 200M bid" for a plate (2014, BBC citing Doha News).** A bid, not a confirmed sale.
 - **Pigeons.** No verified Gulf record. World records are Belgian birds bought by Chinese buyers, and Basra (Iraq) auctions are outside scope.
