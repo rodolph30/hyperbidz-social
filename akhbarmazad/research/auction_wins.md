@@ -684,6 +684,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified (official WAM report, carried by Gulf News and Al Bayan)
 - **Photo rights:** The WAM auction photo used by both Gulf News and Al Bayan (a horse shown in the Ajman ring at night). It is not captioned as AJ Yas, so credit it "الصورة: وام · من المزاد".
 
+### 51. Michael Jackson's "Thriller" jacket: $13.33 million in Abu Dhabi (fresh, posted as M047)
+- **EN headline:** Michael Jackson's Thriller jacket sells for a record $13.3 million in Abu Dhabi
+- **AR headline:** سترة مايكل جاكسون في «ثريلر» بـ 13.3 مليون دولار في أبوظبي
+- **Item:** The red-and-black calf-leather jacket Michael Jackson wore in the 1983 "Thriller" video (the pre-zombie one of two made; the distressed one is at the Rock & Roll Hall of Fame). Designed by Deborah Nadoolman Landis; signed inside ("To Bush and Dennis All My Love. Michael Jackson") and on the sleeve.
+- **Winner:** Unidentified buyer (CNN, Gulf News "one music fan", Mythpost "not named").
+- **Price:** US$13,330,000 (Dh48,954,425 per Gulf News; Anadolu $13.33M "according to the auction house's official records"). Hammer vs premium split not officially published (a Facebook page claims $11M hammer: not used).
+- **Where/when:** Julien's Auctions, "Michael Jackson: The Fashion Legacy" evening sale, Rosewood Abu Dhabi (Al Maryah Island), Monday **7 December 2026**; part of Julien's first Celebrity & Pop Culture Experience (7–9 Dec).
+- **Wow detail:** Sold for $1.8M at Julien's Beverly Hills in June 2011 (Guinness: most expensive jacket at auction then), so more than 7x in 15 years; online bidding stood at $9.5M on 4 Dec. Julien's says it is the most expensive garment worn in a music video ever sold at auction. Same sale: the Motown 25 glove ≈ $1.536M, the loafers ≈ $896K (Fakti.bg only; not used).
+- **Sources:** [Gulf News, 8 Dec 2026](https://gulfnews.com/entertainment/michael-jacksons-thriller-jacket-sells-for-13-million-at-record-shattering-abu-dhabi-auction-1.500775072); [Anadolu Agency, 7 Dec 2026](https://www.aa.com.tr/en/culture/michael-jackson-s-iconic-thriller-jacket-sells-for-record-133m/4150984); [CNN, 7 Dec 2026](https://edition.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli); also Asharq Al-Awsat (Arabic) and Arabian Business (search excerpts).
+- **Confidence:** Verified (three reputable outlets opened, all citing Julien's)
+- **Photo rights:** Studio photo of the jacket itself (white background, signature visible), "Supplied" to Gulf News (the auction house's lot shot). Not Getty/Reuters/AP/AFP. Credit "الصورة: غلف نيوز".
+
 ---
 
 ## Recurring events to watch (late 2026 → early 2027)
