@@ -174,6 +174,7 @@ Compiled 23 October 2026. 17 entries: **16 Verified** and **1 Partly verified**.
 - **Sources:** [Sotheby's article with sale price (official)](https://www.sothebys.com/en/articles/great-women-artists-of-the-middle-east); [Sotheby's lot page (estimate, provenance)](https://www.sothebys.com/en/buy/auction/2025/origins/secret-of-the-cube).
 - **Confidence:** Verified (official). Note: FindArtInfo lists the sale as 17 January 2025; Sotheby's own pages say 8 February 2025, so use Sotheby's.
 - **Photo:** The Sotheby's lot page og:image is the cube (© Sotheby's).
+- **Used:** M048 (9 Dec 2026). Re-checked on the Sotheby's article (sale price 144,000 USD) and lot page (lot 5, est. USD 80,000–120,000, 21 x 12 x 12 cm, 1977). Photo: the 4096 px og:image (the 1600 px resize returns a placeholder), padded white to the frame.
 
 ### 10. Touch special numbers: 10 times the official price
 - **EN headline:** Touch's special numbers sell for 10x their official price at e-auction
