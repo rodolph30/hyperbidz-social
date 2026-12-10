@@ -65,6 +65,8 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 | 47 | Bahrain plate 630000 fetches BD 79,000 | Bahrain plate 630000 | $210K | Manama | 2018 | Verified |
 | 48 | Two digits, AED 6.72m: CC 44 tops Dubai's 121st plate auction | Dubai plate CC 44 | $1.83M | Dubai | 2026 | Verified |
 | 50 | AJ Yas tops the 2026 Ajman horse auction at AED 2m | Purebred Arabian horse AJ Yas | $544K | Ajman | 2026 | Verified |
+| 51 | Michael Jackson's Thriller jacket sells for $13.33m in Abu Dhabi | Thriller jacket | $13.33M | Abu Dhabi | 2026 | Verified |
+| 52 | A 173-km GMA T.50 sells for $6.42m in Abu Dhabi | 2024 Gordon Murray Automotive T.50 (chassis 081) | $6.42M | Abu Dhabi | 2026 | Verified |
 
 ---
 
@@ -695,6 +697,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Sources:** [Gulf News, 8 Dec 2026](https://gulfnews.com/entertainment/michael-jacksons-thriller-jacket-sells-for-13-million-at-record-shattering-abu-dhabi-auction-1.500775072); [Anadolu Agency, 7 Dec 2026](https://www.aa.com.tr/en/culture/michael-jackson-s-iconic-thriller-jacket-sells-for-record-133m/4150984); [CNN, 7 Dec 2026](https://edition.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli); also Asharq Al-Awsat (Arabic) and Arabian Business (search excerpts).
 - **Confidence:** Verified (three reputable outlets opened, all citing Julien's)
 - **Photo rights:** Studio photo of the jacket itself (white background, signature visible), "Supplied" to Gulf News (the auction house's lot shot). Not Getty/Reuters/AP/AFP. Credit "الصورة: غلف نيوز".
+
+### 52. A 173-km Gordon Murray T.50 sells for $6,417,500 in Abu Dhabi (fresh, posted as M049)
+- **EN headline:** A car with 173 km on the clock sells for $6.4 million in Abu Dhabi
+- **AR headline:** سيارة قطعت 173 كم بـ 6.4 مليون دولار
+- **Item:** 2024 Gordon Murray Automotive T.50, chassis 081 of 100, dark silver over blue tartan; single owner in Dubai, 173 km at cataloguing; the McLaren F1's "spiritual successor" (V12, 12,100 rpm, 997 kg).
+- **Winner:** Not named.
+- **Price:** US$6,417,500 (RM Sotheby's lot page, "Sold"); estimate $5.5M–6M. ≈ AED 23.56M at 3.6725.
+- **Where/when:** RM Sotheby's "Driven by Design: Cars", Abu Dhabi Collectors' Week, Saadiyat Grove Experience Center, Wednesday **9 December 2026**, lot 121.
+- **Wow detail:** List price £2.36M plus taxes (RM Sotheby's story; carsales 2020); all 100 sold within 48 hours. Not a model record (Broad Arrow sold chassis 009 for $8,035,000 in April 2026). Same night the 2027 McLaren MCL41 F1 car made $9,005,000 (not used; repeats M021's idea).
+- **Sources:** [RM Sotheby's lot page](https://rmsothebys.com/auctions/ad26/lots/r0015-2024-gordon-murray-automotive-t50/); [RM Sotheby's story](https://rmsothebys.com/stories/all/when-less-is-so-much-more); [Hagerty past sale](https://www.hagerty.ca/valuation-tools/past-sales/2024-gordon_murray_automotive-t.50/SA93CAYA1RW458081/7b09149c-c100-4887-9e41-271c5e45246a)
+- **Confidence:** Verified (official auction-house result)
+- **Photo rights:** RM Sotheby's own lot photo (og:image, "Courtesy of RM Sotheby's"). Credit "الصورة: آر إم سوذبيز".
 
 ---
 
