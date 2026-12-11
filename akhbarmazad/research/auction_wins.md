@@ -710,6 +710,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified (official auction-house result)
 - **Photo rights:** RM Sotheby's own lot photo (og:image, "Courtesy of RM Sotheby's"). Credit "الصورة: آر إم سوذبيز".
 
+### 53. Saudi Jockey Club auction: colt No. 336 for SAR 1.9 million (fresh, posted as M050)
+- **EN headline:** A colt born in 2025 sells for SAR 1.9 million in Riyadh
+- **AR headline:** مُهر من مواليد 2025 بـ 1.9 مليون ريال
+- **Item:** Colt No. 336 (by Semper Fortis out of Animal Appeal, per Asharq Al-Awsat and Sabq), one of 420 colts and fillies born in 2025 offered at the Jockey Club of Saudi Arabia's 2026 auction.
+- **Winner:** Saleh Saud Al-Ruwais (named by SPA, Asharq Al-Awsat, Sabq), who also topped total purchases with SAR 11,070,000. Seller: Mohammed Abdullah Al-Masoudi.
+- **Price:** SAR 1,900,000, the auction's top sale, on day four (the top daily total, SAR 9,130,000). ≈ $506,666 at 3.75 ("نحو 506 آلاف دولار").
+- **Where/when:** King Abdulaziz Racecourse, Al-Janadriyah, Riyadh; five sale days 29 Nov–6 Dec 2026 (days 1–4 Sun 29 Nov–Wed 2 Dec, day 5 Sun 6 Dec per the club's preview release; the sources don't date day four explicitly, so the card says "ديسمبر 2026"). Results published 8 Dec 2026.
+- **Wow detail:** 263 of 420 horses sold for SAR 37,545,000; 132 buyers; horses sold here get seven dedicated races worth SAR 3.45M.
+- **Sources:** [SPA (EN)](https://www.spa.gov.sa/en/N2746577); [SPA (AR)](http://www.spa.gov.sa/N2746492); [Asharq Al-Awsat](https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5350488); [Sabq](https://sabq.org/article/2r1ovnb); [JCSA preview (schedule)](https://jcsa.sa/ar/news/20261025_riyadh_previewrelease)
+- **Confidence:** Verified (official: SPA, plus two outlets)
+- **Photo rights:** Jockey Club of Saudi Arabia photo of colt 336 (hip number ٣٣٦ visible), as published by Asharq Al-Awsat (caption credit "نادي سباقات الخيل"). Credit "الصورة: نادي سباقات الخيل · الشرق الأوسط".
+
 ---
 
 ## Recurring events to watch (late 2026 → early 2027)
