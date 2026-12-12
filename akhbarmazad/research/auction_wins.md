@@ -419,7 +419,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Photo rights:** Lifestyle sites use images from Sahni's own Instagram (his property). Ask him or RTA.
 - **Re-checked 6 Dec 2026 (M045):** Gulf News x2, Khaleej Times (16 bidders), Emarat Al Youm (92nd open auction; first single-digit plate RTA ever offered at its auctions), Al Arabiya ($8.98M). Opening price disputed (Dh20M vs nominal Dh1M), left out. Used Gulf News' own staff photo (Clint Egbert) of Sahni holding the D 5 plate.
 
-### 29. Dubai plate "AA 8": AED 35 million
+### 29. Dubai plate "AA 8": AED 35 million (posted as M051)
 - **EN headline:** AA 8 sells for AED 35m at a Dubai charity auction
 - **AR headline:** لوحة «AA 8» تُباع بـ35 مليون درهم دعماً لمليار وجبة
 - **Item:** Dubai plate **AA 8**.
