@@ -216,6 +216,8 @@ Compiled 23 October 2026. 17 entries: **16 Verified** and **1 Partly verified**.
 - **Confidence:** Verified
 - **Photo:** The Sotheby's lot page og:image is the painting (© Sotheby's). Gulf Today's og:image is a different artist's painting (Abdul Jabbar Al Yahya), so do not use it.
 - **Caution:** Gulf Today mentions her father's political role. Leave it out.
+- **Second source (13 Dec 2026):** [The National, 31 Dec 2023](https://www.thenationalnews.com/arts-culture/art-design/2023/12/31/arab-artworks-auction-christies-sothebys/): £444,500 ($565,902), No. 4 of the 10 most expensive works by Arab artists at auction in 2023. Lot page: closed 24 Oct 2023, 100 by 100 cm, est. £200–300K. The lot photo is `l23229-csj9q-t1-01.jpg` (the lot page og:image list leads with other lots).
+- **Used:** M052 (13 Dec 2026).
 
 ### 13. "We Are All Beirut": £560,750 for Beirut's arts scene
 - **EN headline:** "We Are All Beirut": Christie's charity sale raises £560,750 for Beirut's arts scene and the Lebanese Red Cross
