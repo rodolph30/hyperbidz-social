@@ -602,7 +602,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Partly verified (one outlet; based on auction videos)
 - **Photo rights:** Gulf News used a screengrab of a social-media video. No official photo.
 
-### 44. Qatar plate 411: QR 3.55 million
+### 44. Qatar plate 411: QR 3.55 million (posted as M053)
 - **EN headline:** Plate 411 sells for QR 3.55m in Doha
 - **AR headline:** لوحة «411» تُباع بـ3.55 مليون ريال في الدوحة
 - **Item:** Qatar three-digit plate **411**.
@@ -612,7 +612,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Wow detail:** It was Qatar's first private-sector plate auction. The same buyer spent another QR 2.72M on two more plates (157 and 158). The 30 plates raised QR 15M.
 - **Sources:** [Doha News](https://dohanews.co/special-qatar-license-plates-auction-brings-in-qr15-million); [VICE](https://www.vice.com/en/article/a-rare-license-plate-number-can-fetch-dollar900000-in-qatar)
 - **Confidence:** Verified (two outlets; VICE relied partly on local reports)
-- **Photo rights:** Doha News owns its auction photos.
+- **Photo rights:** Doha News owns its auction photos. Used its lead photo of plate 411 (untitled-2-of-7), credited "الصورة: دوحة نيوز" (M053).
 
 ### 45. Kuwait number 55555555: KD 210,000
 - **EN headline:** Kuwait: 55555555 sells for KD 210,000
