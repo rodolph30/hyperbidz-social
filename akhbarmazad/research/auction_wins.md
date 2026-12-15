@@ -67,6 +67,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 | 50 | AJ Yas tops the 2026 Ajman horse auction at AED 2m | Purebred Arabian horse AJ Yas | $544K | Ajman | 2026 | Verified |
 | 51 | Michael Jackson's Thriller jacket sells for $13.33m in Abu Dhabi | Thriller jacket | $13.33M | Abu Dhabi | 2026 | Verified |
 | 52 | A 173-km GMA T.50 sells for $6.42m in Abu Dhabi | 2024 Gordon Murray Automotive T.50 (chassis 081) | $6.42M | Abu Dhabi | 2026 | Verified |
+| 54 | A chauffeur's retirement gift sells for $896,000 | Cartier London twin-strap driver's watch | $896K | Abu Dhabi | 2026 | Verified |
 
 ---
 
@@ -721,6 +722,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Sources:** [SPA (EN)](https://www.spa.gov.sa/en/N2746577); [SPA (AR)](http://www.spa.gov.sa/N2746492); [Asharq Al-Awsat](https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5350488); [Sabq](https://sabq.org/article/2r1ovnb); [JCSA preview (schedule)](https://jcsa.sa/ar/news/20261025_riyadh_previewrelease)
 - **Confidence:** Verified (official: SPA, plus two outlets)
 - **Photo rights:** Jockey Club of Saudi Arabia photo of colt 336 (hip number ٣٣٦ visible), as published by Asharq Al-Awsat (caption credit "نادي سباقات الخيل"). Credit "الصورة: نادي سباقات الخيل · الشرق الأوسط".
+
+### 54. Cartier twin-strap driver's watch: $896,000 (fresh, posted as M054)
+- **EN headline:** A chauffeur's retirement gift sells for $896,000 in Abu Dhabi
+- **AR headline:** هدية تقاعد لسائق بـ 896 ألف دولار
+- **Item:** Cartier London 18k yellow gold driver's twin strap wristwatch, circa 1970-71 (lot 55, "The Shapes of Cartier", sale AD2602).
+- **Winner:** Not disclosed.
+- **Price:** $896,000 (≈ AED 3.29M); estimate $100,000–150,000 (5.97x the high estimate).
+- **Where/when:** Sotheby's Collectors' Week, Abu Dhabi, 9 December 2026.
+- **Wow detail:** Bought at Cartier Bond Street in 1970 by a British businessman as a retirement gift for his chauffeur. One of three world records in the sale; all 58 watches sold.
+- **Sources:** [Sotheby's lot](https://www.sothebys.com/en/buy/auction/2026/shapes-of-cartier-watches-ad2602/a-very-rare-avant-garde-yellow-gold-drivers-twin); [Sotheby's results](https://www.sothebys.com/en/articles/editorial-dianas-revenge-dress-turners-rome-and-les-lalanne-in-one-record-breaking-action-packed-week); [The National](https://www.thenationalnews.com/arts-culture/2026/12/11/sothebys-abu-dhabi-sales-exceed-58-million-as-mohamed-ahmed-ibrahim-sets-auction-record/); [Harper's Bazaar Arabia](https://www.harpersbazaararabia.com/hbanews/a-remarkable-collection-of-vintage-cartier-watches-is-coming-to-abu-dhabi)
+- **Confidence:** Verified (official + outlets)
+- **Photo rights:** Sotheby's press image via Harper's Bazaar Arabia, credited.
 
 ---
 
