@@ -68,6 +68,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 | 51 | Michael Jackson's Thriller jacket sells for $13.33m in Abu Dhabi | Thriller jacket | $13.33M | Abu Dhabi | 2026 | Verified |
 | 52 | A 173-km GMA T.50 sells for $6.42m in Abu Dhabi | 2024 Gordon Murray Automotive T.50 (chassis 081) | $6.42M | Abu Dhabi | 2026 | Verified |
 | 54 | A chauffeur's retirement gift sells for $896,000 | Cartier London twin-strap driver's watch | $896K | Abu Dhabi | 2026 | Verified |
+| 55 | Mongolian falcon opens at SAR 100K, sells for SAR 1.4m | Young Mongolian saker falcon | $373K | Malham, Riyadh | 2026 | Verified |
 
 ---
 
@@ -734,6 +735,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Sources:** [Sotheby's lot](https://www.sothebys.com/en/buy/auction/2026/shapes-of-cartier-watches-ad2602/a-very-rare-avant-garde-yellow-gold-drivers-twin); [Sotheby's results](https://www.sothebys.com/en/articles/editorial-dianas-revenge-dress-turners-rome-and-les-lalanne-in-one-record-breaking-action-packed-week); [The National](https://www.thenationalnews.com/arts-culture/2026/12/11/sothebys-abu-dhabi-sales-exceed-58-million-as-mohamed-ahmed-ibrahim-sets-auction-record/); [Harper's Bazaar Arabia](https://www.harpersbazaararabia.com/hbanews/a-remarkable-collection-of-vintage-cartier-watches-is-coming-to-abu-dhabi)
 - **Confidence:** Verified (official + outlets)
 - **Photo rights:** Sotheby's press image via Harper's Bazaar Arabia, credited.
+
+### 55. Mongolian saker falcon: SAR 1.4 million (posted as M055)
+- **EN headline:** A Mongolian falcon opens at SAR 100,000 and sells for SAR 1.4 million in Riyadh
+- **AR headline:** صقر منغولي في الرياض بـ 1.4 مليون ريال
+- **Item:** Young Mongolian saker falcon (حر فرخ).
+- **Winner:** Not disclosed (seller not named either).
+- **Price:** SAR 1,400,000 (≈ $373K at 3.75); opening bid SAR 100,000.
+- **Where/when:** Mongolian falcon auction, fifth night, Saudi International Falcons and Hunting Exhibition 2026, Malham, north of Riyadh, Friday 9 October 2026.
+- **Wow detail:** 14x its opening bid; the most expensive falcon in this auction's history (SPA). Not an all-Saudi or world record (see #32 and #5).
+- **Sources:** [SPA (official)](https://www.spa.gov.sa/N2697567); [Gulf News](https://gulfnews.com/world/gulf/saudi/worlds-most-expensive-mongolian-falcon-sells-for-record-sr14-million-at-saudi-auction-1.500706030); [Sabq](https://sabq.org/article/7ryv77q); Al Arabiya (11 Oct 2026)
+- **Confidence:** Verified (official + outlets)
+- **Photo rights:** Gulf News lead image ("Supplied"), credited. SPA's photos carry a watermark.
 
 ---
 
