@@ -304,6 +304,20 @@ Compiled 23 October 2026. 17 entries: **16 Verified** and **1 Partly verified**.
 - **Confidence:** Verified (official + two outlets).
 - **Photo:** Bonhams lot page og:image is the painting (© Bonhams). Used for M020.
 
+### 19. "Pink Legacy": $50 million (added 17 Dec 2026)
+- **EN headline:** The house run by Lebanese-origin Nayla Hayek pays $50m for a pink diamond
+- **AR headline:** ماسة وردية نادرة بـ50 مليون دولار
+- **Item:** 18.96-carat Fancy Vivid Pink diamond, renamed "The Winston Pink Legacy".
+- **Winner:** **Harry Winston** (Swatch Group; CEO Nayla Hayek, Swiss of Lebanese origin).
+- **Price:** CHF 50,375,000 (≈ $50M; Christie's press release gives $50,375,000). Estimate $30–50M.
+- **Where/when:** Christie's Geneva, 13 November 2018.
+- **Sources:** [Christie's results press release, 23 Nov 2018 (official)](https://press.christies.com/results-genevageneva-luxury-salesthe-finest-jewels-watches-and-wine); [Christie's story, 12 Dec 2018 (official)](https://www.christies.com/en/stories/the-pink-legacy-diamond-a0385eda4455408495a56e78020cd2bf); [Harry Winston announcement (buyer)](https://www.harrywinston.com/en/the-house/news-and-events/news18_winstonlegacypink); [Reuters, 13 Nov 2018](https://www.reuters.com/article/lifestyle/harry-winston-jeweler-buys-pink-legacy-diamond-for-record-50-million-christi-idUSKCN1NI2SR); [Al Arabiya English, 15 Nov 2018](https://english.alarabiya.net/variety/2018/11/15/-50-mln-rare-diamond-snapped-up-by-Lebanese-origin-business-woman); [swissinfo, 29 Jun 2010](https://www.swissinfo.ch/eng/business/time-stops-for-swatch-founder/15315486).
+- **Confidence:** Verified (official, buyer's own announcement, Reuters).
+- **Caution:** The company bought it, not Nayla Hayek personally. Record only per carat, pink, as of 2018.
+- **Related, not yet researched:** the same house bought the 101.73 ct Winston Legacy ($26.7M, 2013) and the Winston Blue ($23.8M, 2014), both at Christie's Geneva (artnet).
+
+---
+
 ## Recurring Lebanese auction events to watch
 
 | When | Event | Why it matters | Status of date |
