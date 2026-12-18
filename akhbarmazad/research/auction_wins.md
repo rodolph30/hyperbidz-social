@@ -494,7 +494,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified
 - **Photo rights:** MBRGI / Emirates Auction. Ask the organiser.
 
-### 35. Dubai plate "BB 12" and the AED 109m night
+### 35. Dubai plate "BB 12" and the AED 109m night (posted as M057)
 - **EN headline:** BB 12 tops Dubai's biggest-ever plate auction: AED 109m in one night
 - **AR headline:** «BB 12» تتصدر أكبر مزاد لوحات في تاريخ دبي بحصيلة 109 ملايين درهم
 - **Item:** Dubai plate **BB 12** (top lot).

@@ -127,7 +127,7 @@ body{font-family:'Cairo';color:#fff;position:relative}
 /* headline */
 .hl{position:absolute;top:166px;left:58px;right:58px;direction:rtl;text-align:right}
 .hl h1{font-weight:900;font-size:80px;line-height:1.12;text-shadow:0 6px 24px rgba(0,0,0,.45)}
-.hl h2{font-weight:900;font-size:86px;line-height:1.15;margin-top:2px;
+.hl h2{font-weight:900;font-size:86px;line-height:1.15;margin-top:2px;padding-bottom:12px;margin-bottom:-12px;
   background:linear-gradient(180deg,#FFF0C2 0%,#F4C65A 45%,#C28A28 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
 .rule{width:260px;height:6px;background:#E3202B;margin:16px 0 10px auto;border-radius:3px}
