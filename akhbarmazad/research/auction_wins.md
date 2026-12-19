@@ -69,6 +69,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 | 52 | A 173-km GMA T.50 sells for $6.42m in Abu Dhabi | 2024 Gordon Murray Automotive T.50 (chassis 081) | $6.42M | Abu Dhabi | 2026 | Verified |
 | 54 | A chauffeur's retirement gift sells for $896,000 | Cartier London twin-strap driver's watch | $896K | Abu Dhabi | 2026 | Verified |
 | 55 | Mongolian falcon opens at SAR 100K, sells for SAR 1.4m | Young Mongolian saker falcon | $373K | Malham, Riyadh | 2026 | Verified |
+| 56 | Egyptian painting sells in Dubai for 12 times its estimate | Mahmoud Saïd, *Les Chadoufs* (1934) | $2.43M | Dubai | 2010 | Verified |
 
 ---
 
@@ -748,6 +749,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified (official + outlets)
 - **Photo rights:** Gulf News lead image ("Supplied"), credited. SPA's photos carry a watermark.
 
+### 56. Mahmoud Saïd's "Les Chadoufs": $2,434,500 (posted as M058)
+- **EN headline:** Egyptian painting sells in Dubai for 12 times its estimate
+- **AR headline:** لوحة فنان مصري في دبي بـ 12 ضعف تقديرها
+- **Item:** *Les Chadoufs* (الشواديف), 1934, oil on panel, 89 x 117 cm, by Mahmoud Saïd (Egypt, 1897–1964); from the collection of Dr. Mohammed Said Farsi, former mayor of Jeddah.
+- **Winner:** Not disclosed (BBC: "the identity of the buyer is unknown").
+- **Price:** $2,434,500 / AED 8,939,484; estimate $150,000–200,000.
+- **Where/when:** Christie's Dubai, Jumeirah Emirates Towers, 27 April 2010.
+- **Wow detail:** 12x its high estimate; then the record for any modern painting by a Middle Eastern artist. Overtaken on 26 Oct 2010 by Saïd's *Whirling Dervishes* ($2,546,000, Christie's Dubai).
+- **Sources:** [Christie's](https://www.christies.com/lot/lot-mahmoud-said-egyptian-1897-1964-5305194); [BBC](http://news.bbc.co.uk/2/hi/middle_east/8649499.stm); [Artdaily](https://artdaily.cc/news/37702/Christie-s-Dubai-Auction-of-Modern-and-Contemporary-Art-Realises-3-Times-Its-Estimate); [Al Bayan](https://www.albayan.ae/our-homes/2010-04-29-1.203518)
+- **Confidence:** Verified (official + outlets)
+- **Photo rights:** Christie's catalogue image, credited.
+
 ---
 
 ## Recurring events to watch (late 2026 → early 2027)
@@ -799,3 +812,6 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Ferrari Luce "Chassis 0", $40M (RM Sotheby's Monterey, Aug 2026).** Verified, but not in the Gulf and the buyer is not named.
 - **Saint-Jean-Cap-Ferrat estate, $20.1M (Sotheby's Concierge Auctions at Abu Dhabi Collectors' Week).** Single source (Observer) and the property is abroad.
 - **Michael Jackson glove and *Thriller* jacket (Abu Dhabi, Dec 2026).** Not sold yet; listed under events to watch.
+- **Kuwait ewe "Al-Naama", KD 40,000 (≈ $131,600), Dec 2019.** Checked 19 Dec 2026: Gulf Today, Okaz and Middle East Monitor say "sold", but Al Jazeera Net (24 Dec 2019), citing the Kuwaiti daily Al Rai, says the owner backed out and she was never sold, for the second time after a KD 50,000 bid. All rest on one viral video. Not a sale: don't use.
+- **Kuwait camel "Arnoun", Dec 2019.** Viral video only; outlets give KD 200,000 or KD 16.2M. Unverified.
+- **Racing camel bought by Sheikh Hamdan bin Mohammed at ADIHEX, Oct 2008.** The National says AED 5.8M (2015, 2017) and AED 6M (2008); Al Bayan (2010) says AED 6M. The camel's name differs too (Bint Nassi / Bint Zaafarana), and there's no photo. Not used.
