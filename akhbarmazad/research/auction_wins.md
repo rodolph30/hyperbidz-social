@@ -761,6 +761,18 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Confidence:** Verified (official + outlets)
 - **Photo rights:** Christie's catalogue image, credited.
 
+### 57. Panama Geisha coffee, 20 kg: AED 2,218,785 to Dubai's Julith (posted as M059)
+- **EN headline:** Dubai cafe pays AED 2.2 million for 20 kg of coffee, the highest price ever paid for coffee at auction
+- **AR headline:** 20 كيلو من القهوة بـ2.2 مليون درهم
+- **Item:** 20 kg of washed Geisha ("Nido 7", lot GW-01) from Hacienda La Esmeralda, Boquete, Panama; 98/100 points.
+- **Winner:** **Julith Coffee & Roastery**, Al Quoz, Dubai (named by the organiser).
+- **Price:** US$604,080 / AED 2,218,785 (US$30,204 per kg).
+- **Where/when:** Best of Panama online auction (Specialty Coffee Association of Panama), 6–7 August 2025.
+- **Wow detail:** 549 bids; served at AED 3,600 a cup from November 2025. The 2026 auction topped at $18,004/kg, so the record stood as of 20 Dec 2026.
+- **Sources:** [SCAP (organiser)](https://scap-panama.com/cafe-geisha-de-panama-sacude-al-mundo-con-impresionantes-records-mundiales); [The National](https://www.thenationalnews.com/lifestyle/food/2025/08/08/julith-coffee-roastery-dubai-2-million/); [Gulf News](https://gulfnews.com/food/dubai-cafe-offers-worlds-most-expensive-coffee-at-dhs3600-a-cup-1.500318683)
+- **Confidence:** Verified (organiser + two outlets)
+- **Photo rights:** Julith press photo via The National, credited.
+
 ---
 
 ## Recurring events to watch (late 2026 → early 2027)
