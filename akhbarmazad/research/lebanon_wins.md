@@ -318,6 +318,21 @@ Compiled 23 October 2026. 17 entries: **16 Verified** and **1 Partly verified**.
 
 ---
 
+### 20. Lebanon 250 livres banknote, 1939: $43,920 (added 21 Dec 2026)
+- **EN headline:** A 250-lira Lebanese banknote sells for $43,920
+- **AR headline:** 250 ليرة لبنانية بـ43,920 دولاراً
+- **Item:** Banque de Syrie et du Liban, 250 livres, 1939, Pick 21, PMG Extremely Fine 40, serial K.5 979. Highest denomination of the 1939 series.
+- **Winner:** Undisclosed.
+- **Price:** $43,920 (price realized), the top lot of a $1,543,704 sale.
+- **Where/when:** Heritage Auctions, Dallas, World Paper Money sale 4058, lot 24362. 26 March 2026.
+- **Wow detail:** About 112,000 printed, nearly all redeemed; second finest of eight graded by PMG.
+- **Sources:** [Heritage lot page](https://currency.ha.com/itm/world-currency/lebanon-banque-de-syrie-et-du-liban-250-livres-1939-pick-21-pmg-extremely-fine-40/a/4058-24362.s); [Heritage press release](https://currency.ha.com/heritage-auctions-press-releases-and-news/lebanese-250-livres-leads-heritage-s-world-paper-money-auction-to-1.54-million.s?releaseId=5413); [PMG](https://www.pmgnotes.com/news/article/14965/heritage-lebanon-livres/).
+- **Confidence:** Verified (official).
+- **Photo:** PMG's scan of the exact note. Used for M060.
+- **Caution:** Not a record: the same type and grade made [$57,600 at Heritage on 23 Apr 2020](https://currency.ha.com/itm/a/4022-28449.s). A specimen made [$33,600 at Stack's Bowers, July 2025](https://www.numismaticnews.net/beauty-in-every-form-at-stacks-bowers). Never compare with today's lira.
+
+---
+
 ## Recurring Lebanese auction events to watch
 
 | When | Event | Why it matters | Status of date |
