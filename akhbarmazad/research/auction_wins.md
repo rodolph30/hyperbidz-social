@@ -27,7 +27,7 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 | 9 | 666-6666: the world's most expensive phone number, still | Qtel number 666-6666 | $2.75M | Doha | 2006 | Verified |
 | 10 | An F1 car that hasn't raced yet sold for $11.48m | 2026 McLaren F1 MCL40A | $11.48M | Abu Dhabi | 2025 | Verified |
 | 11 | McLaren F1 sells for $25.3m: the region's biggest car sale | 1994 McLaren F1 | $25.32M | Abu Dhabi | 2025 | Verified |
-| 12 | "King 1": Saudi plate م ل ك 1 goes for SAR 15.7m all-in | Saudi plate KLZ 1 (م ل ك 1) | $3.57M hammer / $4.2M all-in | Riyadh | 2025 | Partly verified |
+| 12 | "King 1": Saudi plate م ل ك 1 goes for SAR 15.7m all-in | Saudi plate KLZ 1 (م ل ك 1) | $3.57M hammer / $4.2M all-in | Riyadh | 2025 | Verified (posted as M061) |
 | 13 | AA 9: AED 38m for two letters and a digit | Dubai plate AA 9 | $10.35M | Dubai | 2021 | Verified |
 | 14 | BinGhatti outbids a 13-year-old to win DD 5 for AED 35m | Dubai plate DD 5 | $9.53M | Dubai | 2025 | Verified |
 | 15 | A single kingfish sold for AED 200,000 | Tournament-caught kingfish | $54.5K | Abu Dhabi | 2020 | Verified |
@@ -212,17 +212,17 @@ Compiled 23 October 2026. 47 entries in total: **41 Verified** and **6 Partly ve
 - **Photo rights:** Owned by RM Sotheby's ("Courtesy Sotheby's/RM"). Ask RM Sotheby's.
 - **Re-checked 4 Nov 2026 (M013):** press release, lot page (Lot 432), Observer and Octane all give $25,317,500. Photo used: the lot page og:image `cdn.rmsothebys.com/6/a/7/0/6/7/6a70674126ea603eed2f365e7c16313ee35562e0.jpg` (1280x640, the car in white on black), credited "الصورة: آر إم سوذبيز".
 
-### 12. Saudi "King 1" plate (م ل ك 1): SAR 15.7 million all-in
+### 12. Saudi "King 1" plate (م ل ك 1): SAR 15.7 million all-in (posted as M061)
 - **EN headline:** "King 1": Saudi plate م ل ك 1 goes for SAR 15.7m all-in
 - **AR headline:** لوحة «م ل ك 1» تُباع بـ15.7 مليون ريال في معرض الرياض للسيارات
 - **Item:** Saudi plate **م ل ك 1** (KLZ 1). The letters spell "Malik", meaning "King".
-- **Winner:** Not named. Gulf News says only that the new owner already has a plate reading "N W R 7".
+- **Winner:** Not named by any reputable outlet. Gulf News says only that the new owner already has a plate reading "N W R 7".
 - **Price:** SAR 13.4M hammer (≈ US$3.57M), plus SAR 2M VAT and SAR 335,000 commission, about SAR 15.7M in total (≈ US$4.2M).
 - **Where/when:** Riyadh Car Show 2025 live auction, Riyadh. December 2025 (Gulf News, 14 December 2025).
 - **Wow detail:** It is the most expensive plate in Riyadh Car Show history. The price came from the meaning of the letters as much as from the single digit.
-- **Sources:** [Gulf News](https://gulfnews.com/world/gulf/saudi/record-breaking-auction-klz-1-plate-sells-for-sar-157-million-in-riyadh-1.500379741); [Saudi Auto](https://saudiauto.com.sa/en/car-plate-auctions)
-- **Confidence:** Partly verified. One major outlet plus a specialist auto site; no official organiser statement was found.
-- **Photo rights:** Gulf News credits the image to "X" (social media). No official photo was located. Use a graphic.
+- **Sources:** [Riyadh Motor Show closing press release on Zawya (official, 15 Dec 2025: Al-Qahtani Auctions, SAR 13.4M, auction total over SAR 40M)](https://www.zawya.com/en/press-release/events-and-conferences/riyadh-motor-show-concludes-with-a-historic-auction-l23dsbx5); [Gulf News](https://gulfnews.com/world/gulf/saudi/record-breaking-auction-klz-1-plate-sells-for-sar-157-million-in-riyadh-1.500379741); [Assayyarat](https://www.assayyarat.com/%D8%A8%D9%8A%D8%B9-%D8%AB%D8%A7%D9%86%D9%8A-%D8%A3%D8%BA%D9%84%D9%8A-%D9%84%D9%88%D8%AD%D8%A9-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-13-4-%D9%85%D9%84%D9%8A%D9%88%D9%86); [Saudi Auto](https://saudiauto.com.sa/en/car-plate-auctions)
+- **Confidence:** Verified (22 Dec 2026): the organiser's closing press release plus Gulf News and Assayyarat.
+- **Photo rights:** Assayyarat's og:image shows the plate on the auction screen (likely from X originally). Used cropped to the plate, credited "موقع السيارات" (M061).
 
 ### 13. Dubai plate "AA 9": AED 38 million
 - **EN headline:** AA 9: AED 38 million for two letters and a digit
